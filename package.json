@@ -1,0 +1,47 @@
+{
+  "name": "@baseworks/eventstore",
+  "version": "0.1.0",
+  "description": "Append-only, multi-tenant event store over libSQL/SQLite (and Postgres schema) — streams, optimistic concurrency, global ordering.",
+  "type": "module",
+  "publishConfig": { "access": "public" },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./http-client": {
+      "types": "./dist/http-client.d.ts",
+      "default": "./dist/http-client.js"
+    },
+    "./schema/sqlite": {
+      "types": "./dist/schema/sqlite/index.d.ts",
+      "default": "./dist/schema/sqlite/index.js"
+    },
+    "./schema/pg": {
+      "types": "./dist/schema/pg/index.d.ts",
+      "default": "./dist/schema/pg/index.js"
+    }
+  },
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.44.7",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@libsql/client": "^0.14.0",
+    "@types/node": "^22.20.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.9"
+  }
+}
