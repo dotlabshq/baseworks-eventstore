@@ -2,6 +2,7 @@
   "name": "@baseworks/eventstore",
   "version": "0.1.0",
   "description": "Append-only, multi-tenant event store over libSQL/SQLite (and Postgres schema) — streams, optimistic concurrency, global ordering.",
+  "repository": { "type": "git", "url": "git+https://github.com/dotlabshq/baseworks-eventstore.git" },
   "type": "module",
   "publishConfig": { "access": "public" },
   "main": "./dist/index.js",
@@ -24,7 +25,7 @@
       "default": "./dist/schema/pg/index.js"
     }
   },
-  "files": ["dist", "src"],
+  "files": ["dist", "src", "!src/**/*.test.ts"],
   "scripts": {
     "build": "tsup",
     "dev": "tsx watch src/index.ts",
