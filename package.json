@@ -34,11 +34,11 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "drizzle-orm": "^0.44.7",
+    "drizzle-orm": "^0.45.4",
     "zod": "^3.25.76"
   },
   "devDependencies": {
-    "@libsql/client": "^0.14.0",
+    "@libsql/client": "^0.18.0",
     "@types/node": "^22.20.0",
     "tsup": "^8.5.1",
     "tsx": "^4.23.0",
